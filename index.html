@@ -1,0 +1,39 @@
+<!-- step 1=go the google account
+ step2=api and services(enable the map)
+ step3= enable javascript api maps
+ step4=get the api key through the credenials
+ -->
+<!DOCTYPE html> 
+<html>
+<head>
+  <title>Google Map</title>
+  <style>
+    #map {
+      height: 5000px;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<h3>My Google Map</h3>
+<div id="map"></div>
+
+<script>
+function initMap() {
+  var location = { lat: 21.1458, lng: 79.0882 }; // Nagpur
+  var map = new google.maps.Map(document.getElementById("map"), {
+    zoom: 12,
+    center: location
+  });
+  new google.maps.Marker({
+    position: location,
+    map: map
+  });
+}
+</script>
+
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCPmBV6Q-dxBfHkAl245oiR1xkKmP5j3vo&callback=initMap"></script>
+
+</body>
+</html>
